@@ -1,0 +1,93 @@
+/* ============================================================
+   暖期·WarmCycle · design-tokens.css（全站设计"宪法"·唯一来源）
+   浪漫 soft pink + 金 · 女性经期专属运动饮食科普站
+   零 CDN：仅系统字体。改设计 = 改本文件，不改单个页面。
+   ============================================================ */
+:root{
+  /* 底色 Canvas */
+  --canvas:#FDF6F3;       /* 暖米粉底 */
+  --surface:#FFFFFF;      /* 卡片 */
+  --surface-2:#FBF0EE;    /* 浅粉次级面 */
+  --surface-3:#F6E4E3;    /* 更深一档暖粉 */
+
+  /* 文字 Ink */
+  --ink:#4A2B3A;          /* 深梅紫正文 */
+  --ink-soft:#7A5668;     /* 次级文字 */
+  --ink-muted:#7D5E6B;    /* 弱化文字（对 surface-3/canvas/白底 ≥4.5:1） */
+
+  /* 主色 Primary — 玫瑰粉 */
+  --pri:#D8708F;
+  --pri-deep:#B84E6E;
+  --pri-soft:#F7E3E8;
+  --pri-wash:rgba(216,112,143,.08);
+
+  /* 强调 Accent — 暖金 */
+  --gold:#C09A4B;
+  --gold-soft:#EAD9B0;
+  --gold-wash:rgba(192,154,75,.10);
+  --gold-deep:#8A6A28;    /* 深金：卡片内功能性分节标题（on surface-2 ≥4.5:1） */
+  --gold-ink:#6B4F1E;     /* 更深金：gold-soft 底上的徽章文字（≥4.5:1） */
+  --tag-peach:#8F4A22;    /* 桃色徽章文字（on #FBE5D8 ≥4.5:1） */
+  --tag-peach-bg:#FBE5D8;
+  --tag-rose:#9C3F6C;     /* 玫紫徽章文字（on #F3D3E0 ≥4.5:1） */
+  --tag-rose-bg:#F3D3E0;
+
+  /* 状态 */
+  --ok:#4E9A6E;
+  --err:#C4586B;
+
+  /* 结构与动效 */
+  --hairline:rgba(184,78,110,.14);
+  --hairline-strong:rgba(184,78,110,.30);
+  --shadow-sm:0 2px 10px rgba(74,43,58,.06);
+  --shadow-md:0 14px 34px rgba(74,43,58,.10);
+  --shadow-lg:0 26px 60px rgba(74,43,58,.14);
+  --radius:20px;
+  --radius-sm:12px;
+  --radius-pill:999px;
+  --dur:.24s;
+  --ease:cubic-bezier(.4,0,.2,1);
+  --nav-h:68px;
+  --maxw:1180px;
+}
+
+/* 字体 */
+:root{
+  --font:'PingFang SC','Microsoft YaHei','Segoe UI',system-ui,'Helvetica Neue',Arial,sans-serif;
+  --font-display:Georgia,'Times New Roman','Songti SC','STSong','SimSun',serif;
+}
+
+/* ============================================================
+   基础 Reset & 全局
+   ============================================================ */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--canvas);
+  line-height:1.7;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.22;letter-spacing:.2px;font-weight:600}
+img,svg{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer}
+ul,ol{list-style:none}
+.container{width:min(var(--maxw),92%);margin:0 auto}
+:focus-visible{outline:2px solid var(--pri);outline-offset:2px;border-radius:4px}
+::selection{background:var(--pri-soft);color:var(--pri-deep)}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 区块通用 */
+section{padding:84px 0}
+.sec-head{max-width:680px;margin:0 auto 54px;text-align:center}
+.sec-head .kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:700;letter-spacing:2.4px;
+  color:var(--gold);text-transform:uppercase;margin-bottom:16px;
+}
+.sec-head .kicker::before,.sec-head .kicker::after{content:"";width:26px;height:1px;background:var(--gold-soft)}
+.sec-head h2{font-size:clamp(28px,3.6vw,42px);color:var(--ink);margin-bottom:14px}
+.sec-head p{font-size:16.5px;color:var(--ink-soft);line-height:1.75}

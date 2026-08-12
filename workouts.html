@@ -1,0 +1,543 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>居家运动库｜经期友好·无器械·按阶段筛选｜暖期 WarmCycle</title>
+<meta name="description" content="暖期居家运动库：25+ 个经期友好动作，按「经期前/中/后 × 体型」智能筛选。大体重低冲击、无器械居家、体态塑形、经期舒缓拉伸、新手零基础入门，全部在家可做。健康科普，不构成医疗建议。">
+<link rel="canonical" href="https://www.warmcycle.cn/workouts.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="暖期 WarmCycle">
+<meta property="og:title" content="居家运动库｜经期友好·无器械·按阶段筛选｜暖期 WarmCycle">
+<meta property="og:description" content="25+ 个经期友好动作，按经期前/中/后 × 体型智能筛选，全部在家无器械可做。">
+<meta property="og:url" content="https://www.warmcycle.cn/workouts.html">
+<meta property="og:image" content="https://www.warmcycle.cn/assets/images/H01-hero.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/css/design-tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"首页","item":"https://www.warmcycle.cn/"},
+        {"@type":"ListItem","position":2,"name":"居家运动库","item":"https://www.warmcycle.cn/workouts.html"}
+      ]
+    },
+    {
+      "@type":"Article",
+      "headline":"居家运动库：经期友好动作按阶段筛选指南",
+      "description":"暖期居家运动库：大体重低冲击、无器械居家、体态塑形、经期舒缓拉伸、新手入门，按经期前中后与体型适配。",
+      "inLanguage":"zh-CN"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<!-- ===== 顶部导航（共享块） ===== -->
+<header class="hd">
+  <div class="container hd-in">
+    <a class="brand" href="index.html" aria-label="暖期 WarmCycle 首页">
+      <span class="logo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FDF6F3"/><path d="M40 14c-9.5 0-17 7.4-17 16.6 0 4.9 2 9.2 5.2 12.3C25 38.5 23.5 33 23.5 27 23.5 18 31.5 12 40 14z" fill="#C09A4B"/><path d="M10 44c4-4 8-4 12 0s8 4 12 0 8-4 12 0 6 3.6 8 3" fill="none" stroke="#D8708F" stroke-width="4" stroke-linecap="round"/></svg></span>
+      <span>暖期·WarmCycle<small>WARMCYCLE</small></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="workouts.html" class="active">居家运动库</a>
+      <a href="nutrition.html">营养饮食知识库</a>
+      <a href="plans.html">周期训练专题</a>
+      <a href="cases.html">改造案例</a>
+      <a href="downloads.html">打卡资料</a>
+      <a href="faq.html">常见问答</a>
+    </nav>
+    <button class="btn btn-primary btn-sm hd-cta" onclick="WCopenModal('bmiModal')">我的身体档案</button>
+    <button class="hamburger" id="drawerOpen" aria-label="打开菜单">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- 移动端抽屉 -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="菜单">
+  <button class="drawer-close" id="drawerClose" aria-label="关闭菜单"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <a class="dr-link" href="index.html">首页</a>
+  <a class="dr-link active" href="workouts.html">居家运动库</a>
+  <a class="dr-link" href="nutrition.html">营养饮食知识库</a>
+  <a class="dr-link" href="plans.html">周期训练专题</a>
+  <a class="dr-link" href="cases.html">改造案例</a>
+  <a class="dr-link" href="downloads.html">打卡资料</a>
+  <a class="dr-link" href="faq.html">常见问答</a>
+  <button class="btn btn-primary dr-cta" onclick="WCcloseDrawer();WCopenModal('bmiModal')">我的身体档案</button>
+  <p class="dr-sub">暖期 WarmCycle · 健康科普，不做医疗建议</p>
+</div>
+
+<!-- ===== 主体内容 ===== -->
+<main id="main">
+
+<!-- ===== 页首 ===== -->
+<section class="page-hero" aria-labelledby="wh">
+  <div class="container">
+    <div class="crumb"><a href="index.html">首页</a> / 居家运动库</div>
+    <h1 id="wh">居家运动库 · 经期也能安心练</h1>
+    <p>所有动作零器械、在家就能做。先选你现在的经期阶段和体型，暖期帮你筛出最适合当下的一套——不勉强、不伤身，动起来就好。</p>
+    <div class="ph-hero-badges">
+      <span class="ph-badge">🏠 全部居家</span>
+      <span class="ph-badge">🧘 无器械</span>
+      <span class="ph-badge">💗 经期友好</span>
+      <span class="ph-badge">⏱ 5–20 分钟</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 运动库主体 ===== -->
+<section aria-labelledby="wlist">
+  <div class="container">
+    <h2 id="wlist" class="visually-hidden">居家运动动作列表 · 按经期阶段与体型筛选</h2>
+    <div class="filterbar">
+      <div class="filter-group" data-filter-group="stage" aria-label="按经期阶段筛选">
+        <span class="fg-label">经期阶段</span>
+        <button class="chip on" data-v="">全部</button>
+        <button class="chip" data-v="pre">经期前 · 调理</button>
+        <button class="chip" data-v="mid">经期中 · 舒缓</button>
+        <button class="chip" data-v="post">经期后 · 黄金</button>
+      </div>
+      <div class="filter-group" data-filter-group="bmi" aria-label="按体型筛选">
+        <span class="fg-label">体型</span>
+        <button class="chip on" data-v="">全部</button>
+        <button class="chip" data-v="slim">偏瘦</button>
+        <button class="chip" data-v="normal">正常</button>
+        <button class="chip" data-v="plus">超重</button>
+      </div>
+      <span class="chip-count" id="workoutCount">显示 10 / 10 项</span>
+    </div>
+
+    <div class="workout-grid" id="workoutGrid">
+
+      <!-- ① 大体重低冲击 -->
+      <article class="workout-card" data-tags-stage="post" data-tags-bmi="plus,normal" data-tags="post">
+        <div class="ph wide has-img" data-slot="K01" data-label="靠墙静蹲示范"><img src="assets/images/K01-wall-squat.jpg" alt="靠墙静蹲示范" loading="lazy"></div>
+        <div class="wc-body">
+          <div class="wc-top">
+            <div class="wc-badges"><span class="stg stg-post">经期后</span><span class="bmi bmi-plus">超重</span><span class="diff">★ 入门</span></div>
+            <span style="font-size:12px;color:var(--ink-muted)">15 min</span>
+          </div>
+          <h3>低冲击下肢 · 不伤膝塑腿</h3>
+          <p>三个脚不离地的动作，大体重也能做，激活臀腿、去水肿，全程不弹跳、不冲击膝盖。</p>
+          <ul class="wc-list">
+            <li><b>靠墙静蹲</b> · 背贴墙下滑，保持 30–60 秒 × 3 组</li>
+            <li><b>坐姿抬腿</b> · 椅子坐稳，抬腿至伸直停顿 × 左右各 15 次</li>
+            <li><b>提踵</b> · 站姿踮脚尖，感受小腿发力 × 20 次 × 3 组</li>
+          </ul>
+          <div class="wc-adapt">
+            <b>阶段适配</b>
+            <ul>
+              <li>经期前：减量到 1 组，动作放慢</li>
+              <li>经期中：暂停，改舒缓拉伸（见第④类）</li>
+              <li>经期后：全量 3 组，可加弹力带</li>
+            </ul>
+          </div>
+          <div class="wc-foot"><span>主要作用：去水肿 · 塑腿</span><span>无需器械</span></div>
+        </div>
+      </article>
+
+      <article class="workout-card" data-tags-stage="post,mid" data-tags-bmi="plus" data-tags="post">
+        <div class="ph wide" data-slot="K02" data-label="跪姿俯卧撑示范">
+          <span class="ph-code">K02</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h2l2-3h8l2 3h2a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></svg>
+          <b>图片位 K02</b>
+          <span>跪姿俯卧撑 · 上肢低冲击</span>
+        </div>
+        <div class="wc-body">
+          <div class="wc-top">
+            <div class="wc-badges"><span class="stg stg-post">经期后</span><span class="stg stg-mid">经期中</span><span class="bmi bmi-plus">超重</span><span class="diff">★ 入门</span></div>
+            <span style="font-size:12px;color:var(--ink-muted)">10 min</span>
+          </div>
+          <h3>低冲击上肢 · 改善拜拜肉</h3>
+          <p>跪姿俯卧撑把体重卸在大腿上，超重人群也能练，紧实手臂与背部线条。</p>
+          <ul class="wc-list">
+            <li><b>跪姿俯卧撑</b> · 膝盖着地，躯干呈直线，下放至 90° × 10 次 × 3 组</li>
+            <li><b>桌式支撑</b> · 双手撑椅面，沉肩挺背保持 30 秒 × 3 组</li>
+          </ul>
+          <div class="wc-adapt">
+            <b>阶段适配</b>
+            <ul>
+              <li>经期前：保持 2 组，避免力竭</li>
+              <li>经期中：改桌式支撑静态，或暂停</li>
+              <li>经期后：可升级到 4 组</li>
+            </ul>
+          </div>
+          <div class="wc-foot"><span>主要作用：紧实手臂 · 美背</span><span>无需器械</span></div>
+        </div>
+      </article>
+
+      <!-- ② 无器械居家 -->
+      <article class="workout-card" data-tags-stage="all" data-tags-bmi="all" data-tags="all">
+        <div class="ph wide" data-slot="K03" data-label="床上晨间唤醒示范">
+          <span class="ph-code">K03</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h2l2-3h8l2 3h2a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></svg>
+          <b>图片位 K03</b>
+          <span>床上晨间唤醒 · 零器械</span>
+        </div>
+        <div class="wc-body">
+          <div class="wc-top">
+            <div class="wc-badges"><span class="stg">全阶段</span><span class="bmi">全体型</span><span class="diff">★ 入门</span></div>
+            <span style="font-size:12px;color:var(--ink-muted)">10 min</span>
+          </div>
+          <h3>床上晨间唤醒 · 懒人友好</h3>
+          <p>起床前在被窝里完成，拉伸唤醒全身，适合早起没精神、经期不想动的日子。</p>
+          <ul class="wc-list">
+            <li><b>仰卧抱膝</b> · 双手抱膝贴近胸口，左右各 30 秒</li>
+            <li><b>腿后侧拉伸</b> · 双腿伸直勾起脚尖，够脚踝 30 秒 × 2</li>
+            <li><b>全身翻转</b> · 侧卧翻身 5 次，活动脊柱</li>
+          </ul>
+          <div class="wc-adapt">
+            <b>阶段适配</b>
+            <ul>
+              <li>经期前：配热敷更放松</li>
+              <li>经期中：本动作安全，照做</li>
+              <li>经期后：可衔接黄金期训练</li>
+            </ul>
+          </div>
+          <div class="wc-foot"><span>主要作用：唤醒 · 放松</span><span>床上即可</span></div>
+        </div>
+      </article>
+
+      <article class="workout-card" data-tags-stage="all" data-tags-bmi="all" data-tags="all">
+        <div class="ph wide" data-slot="K04" data-label="椅子全身激活示范">
+          <span class="ph-code">K04</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h2l2-3h8l2 3h2a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></svg>
+          <b>图片位 K04</b>
+          <span>办公室椅子训练 · 零门槛</span>
+        </div>
+        <div class="wc-body">
+          <div class="wc-top">
+            <div class="wc-badges"><span class="stg">全阶段</span><span class="bmi">全体型</span><span class="diff">★ 入门</span></div>
+            <span style="font-size:12px;color:var(--ink-muted)">8 min</span>
+          </div>
+          <h3>椅子全身激活 · 久坐救星</h3>
+          <p>工位边上一把椅子就能做，缓解久坐僵硬，学生党宿舍、上班族工位都适用。</p>
+          <ul class="wc-list">
+            <li><b>椅上深蹲</b> · 坐到椅面再站起 × 12 次 × 3 组</li>
+            <li><b>坐姿提膝</b> · 交替提膝碰对侧手肘 × 20 次</li>
+            <li><b>肩颈绕环</b> · 前后各 10 圈，放松斜方肌</li>
+          </ul>
+          <div class="wc-adapt">
+            <b>阶段适配</b>
+            <ul>
+              <li>经期前：保持原量，动作放缓</li>
+              <li>经期中：跳过提膝，改静态拉伸</li>
+              <li>经期后：全量照做</li>
+            </ul>
+          </div>
+          <div class="wc-foot"><span>主要作用：缓解久坐 · 激活</span><span>工位可做</span></div>
+        </div>
+      </article>
+
+      <!-- ③ 体态塑形 -->
+      <article class="workout-card" data-tags-stage="all" data-tags-bmi="normal,slim" data-tags="all">
+        <div class="ph wide" data-slot="K05" data-label="开肩W字示范">
+          <span class="ph-code">K05</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h2l2-3h8l2 3h2a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></svg>
+          <b>图片位 K05</b>
+          <span>开肩 W 字 · 圆肩驼背</span>
+        </div>
+        <div class="wc-body">
+          <div class="wc-top">
+            <div class="wc-badges"><span class="stg">全阶段</span><span class="bmi bmi-slim">偏瘦</span><span class="bmi">正常</span><span class="diff">★★ 进阶</span></div>
+            <span style="font-size:12px;color:var(--ink-muted)">12 min</span>
+          </div>
+          <h3>圆肩驼背纠正 · 越练越挺拔</h3>
+          <p>针对低头族最常见的圆肩驼背，强化背部中下束，让体态自然挺拔有气质。</p>
+          <ul class="wc-list">
+            <li><b>W 字后拉</b> · 双臂贴墙成 W，向后夹背 × 12 次 × 3 组</li>
+            <li><b>俯身 Y-T</b> · 俯身双臂成 Y/T 形，抬起回落 × 各 10 次</li>
+            <li><b>贴墙站</b> · 后脑勺、肩、臀贴墙站立 2 分钟</li>
+          </ul>
+          <div class="wc-adapt">
+            <b>阶段适配</b>
+            <ul>
+              <li>经期前：保持原量</li>
+              <li>经期中：只做贴墙站与 W 字，减压</li>
+              <li>经期后：全量 + 可负重</li>
+            </ul>
+          </div>
+          <div class="wc-foot"><span>主要作用：改善圆肩驼背</span><span>贴墙即可</span></div>
+        </div>
+      </article>
+
+      <article class="workout-card" data-tags-stage="post" data-tags-bmi="normal,plus" data-tags="post">
+        <div class="ph wide" data-slot="K06" data-label="臀桥提臀示范">
+          <span class="ph-code">K06</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h2l2-3h8l2 3h2a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></svg>
+          <b>图片位 K06</b>
+          <span>臀桥蚌式 · 假胯宽改善</span>
+        </div>
+        <div class="wc-body">
+          <div class="wc-top">
+            <div class="wc-badges"><span class="stg stg-post">经期后</span><span class="bmi">正常</span><span class="bmi bmi-plus">超重</span><span class="diff">★★ 进阶</span></div>
+            <span style="font-size:12px;color:var(--ink-muted)">14 min</span>
+          </div>
+          <h3>假胯宽改善 · 臀线提升</h3>
+          <p>激活臀中肌，改善大腿外侧突出的假胯宽，视觉拉长腿部线条，小肚子也更紧实。</p>
+          <ul class="wc-list">
+            <li><b>臀桥</b> · 仰卧屈膝顶髋，顶峰停顿 2 秒 × 15 次 × 3 组</li>
+            <li><b>蚌式开合</b> · 侧卧开合双腿 × 左右各 15 次</li>
+            <li><b>跪姿后踢腿</b> · 四点支撑后踢 × 左右各 12 次</li>
+          </ul>
+          <div class="wc-adapt">
+            <b>阶段适配</b>
+            <ul>
+              <li>经期前：保持，减少停顿时间</li>
+              <li>经期中：暂停，改侧卧拉伸</li>
+              <li>经期后：全量 + 进阶弹力带</li>
+            </ul>
+          </div>
+          <div class="wc-foot"><span>主要作用：提臀 · 假胯宽</span><span>无需器械</span></div>
+        </div>
+      </article>
+
+      <!-- ④ 有氧舒缓拉伸（经期专用） -->
+      <article class="workout-card" data-tags-stage="pre,mid" data-tags-bmi="all" data-tags="mid">
+        <div class="ph wide" data-slot="K07" data-label="猫牛式示范">
+          <span class="ph-code">K07</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h2l2-3h8l2 3h2a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></svg>
+          <b>图片位 K07</b>
+          <span>猫牛式蝴蝶式 · 经期腰酸</span>
+        </div>
+        <div class="wc-body">
+          <div class="wc-top">
+            <div class="wc-badges"><span class="stg stg-pre">经期前</span><span class="stg stg-mid">经期中</span><span class="bmi">全体型</span><span class="diff">★ 入门</span></div>
+            <span style="font-size:12px;color:var(--ink-muted)">15 min</span>
+          </div>
+          <h3>经期腰酸舒缓拉伸 · 必备</h3>
+          <p>缓解经期腰酸腹痛的专属动作，温和舒展骨盆周围，紧张情绪也跟着放松。</p>
+          <ul class="wc-list">
+            <li><b>猫牛式</b> · 四点支撑，拱背塌背交替 × 10 次缓慢做</li>
+            <li><b>蝴蝶式</b> · 脚心相对，膝盖下压轻弹 × 30 秒 × 3 组</li>
+            <li><b>腰部侧拉伸</b> · 坐姿侧倾拉伸腰侧 × 左右各 30 秒</li>
+          </ul>
+          <div class="wc-adapt">
+            <b>阶段适配</b>
+            <ul>
+              <li>经期前：经前 1–2 天开始练，提前缓解</li>
+              <li>经期中：经期不适时照做，量力而行</li>
+              <li>经期后：可跳过，进入塑形训练</li>
+            </ul>
+          </div>
+          <div class="wc-foot"><span>主要作用：缓解腰酸腹痛</span><span>垫子上即可</span></div>
+        </div>
+      </article>
+
+      <article class="workout-card" data-tags-stage="mid" data-tags-bmi="all" data-tags="mid">
+        <div class="ph wide" data-slot="K08" data-label="助眠拉伸示范">
+          <span class="ph-code">K08</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h2l2-3h8l2 3h2a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></svg>
+          <b>图片位 K08</b>
+          <span>睡前助眠拉伸 · 放松</span>
+        </div>
+        <div class="wc-body">
+          <div class="wc-top">
+            <div class="wc-badges"><span class="stg stg-mid">经期中</span><span class="bmi">全体型</span><span class="diff">★ 入门</span></div>
+            <span style="font-size:12px;color:var(--ink-muted)">10 min</span>
+          </div>
+          <h3>经期助眠放松 · 睡个好觉</h3>
+          <p>经期易失眠烦躁，这套睡前拉伸配合深呼吸，帮身体安静下来，更快入睡。</p>
+          <ul class="wc-list">
+            <li><b>婴儿式</b> · 跪坐前趴，额头贴地呼吸 1 分钟</li>
+            <li><b>仰卧扭转</b> · 屈膝倒向一侧，肩不动 × 左右各 40 秒</li>
+            <li><b>腹式呼吸</b> · 手放腹部，吸气鼓腹呼气收腹 × 10 次</li>
+          </ul>
+          <div class="wc-adapt">
+            <b>阶段适配</b>
+            <ul>
+              <li>经期前：睡前烦躁时可用</li>
+              <li>经期中：每晚睡前做，安神</li>
+              <li>经期后：想放松时也可用</li>
+            </ul>
+          </div>
+          <div class="wc-foot"><span>主要作用：助眠 · 放松</span><span>床上即可</span></div>
+        </div>
+      </article>
+
+      <!-- ⑤ 新手零基础 -->
+      <article class="workout-card" data-tags-stage="all" data-tags-bmi="all" data-tags="all">
+        <div class="ph wide" data-slot="K09" data-label="五分钟启动示范">
+          <span class="ph-code">K09</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h2l2-3h8l2 3h2a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></svg>
+          <b>图片位 K09</b>
+          <span>5 分钟新手启动 · 零基础</span>
+        </div>
+        <div class="wc-body">
+          <div class="wc-top">
+            <div class="wc-badges"><span class="stg">全阶段</span><span class="bmi">全体型</span><span class="diff">★ 入门</span></div>
+            <span style="font-size:12px;color:var(--ink-muted)">5 min</span>
+          </div>
+          <h3>5 分钟新手启动 · 小白友好</h3>
+          <p>从没运动过？别怕。5 分钟超低强度启动，先把「动起来」这个习惯养起来，再谈强度。</p>
+          <ul class="wc-list">
+            <li><b>原地踏步</b> · 1 分钟，摆动手臂</li>
+            <li><b>手臂画圈</b> · 前后各 30 秒</li>
+            <li><b>原地踏步提速</b> · 加摆臂 1 分钟（膝盖不适则放缓）</li>
+          </ul>
+          <div class="wc-adapt">
+            <b>阶段适配</b>
+            <ul>
+              <li>经期前：保持，为启动期</li>
+              <li>经期中：改为慢速原地踏步即可</li>
+              <li>经期后：可在 5 分钟基础上逐步加时</li>
+            </ul>
+          </div>
+          <div class="wc-foot"><span>主要作用：养成习惯 · 启动</span><span>任意场地</span></div>
+        </div>
+      </article>
+
+      <article class="workout-card" data-tags-stage="post" data-tags-bmi="normal,slim" data-tags="post">
+        <div class="ph wide" data-slot="K10" data-label="慢速深蹲示范">
+          <span class="ph-code">K10</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h2l2-3h8l2 3h2a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></svg>
+          <b>图片位 K10</b>
+          <span>慢速深蹲 · 全身基础</span>
+        </div>
+        <div class="wc-body">
+          <div class="wc-top">
+            <div class="wc-badges"><span class="stg stg-post">经期后</span><span class="bmi bmi-slim">偏瘦</span><span class="bmi">正常</span><span class="diff">★ 入门</span></div>
+            <span style="font-size:12px;color:var(--ink-muted)">12 min</span>
+          </div>
+          <h3>全身基础复合 · 慢速安全</h3>
+          <p>新手第一个完整训练：慢速深蹲 + 平板支撑，练到全身主要肌群，为后续进阶打地基。</p>
+          <ul class="wc-list">
+            <li><b>慢速深蹲</b> · 3 秒下放 2 秒起，注意膝盖不内扣 × 12 次 × 3 组</li>
+            <li><b>跪姿平板支撑</b> · 保持 30–45 秒 × 3 组</li>
+            <li><b>靠墙肩胛滑</b> · 贴墙滑动手臂 × 12 次</li>
+          </ul>
+          <div class="wc-adapt">
+            <b>阶段适配</b>
+            <ul>
+              <li>经期前：保持 2 组，充分热身</li>
+              <li>经期中：暂停，改舒缓类</li>
+              <li>经期后：3 组全量，可进阶</li>
+            </ul>
+          </div>
+          <div class="wc-foot"><span>主要作用：全身塑形 · 打基础</span><span>无需器械</span></div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="disclaimer">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+      <span><b>注意：</b>运动请量力而行。若经痛严重、经量异常或医生建议休息，请暂停运动并及时就医。本内容为健康科普，不构成医疗建议。</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 底部 CTA ===== -->
+<section style="padding:40px 0 20px" aria-label="引导">
+  <div class="container">
+    <div class="dl-band">
+      <div>
+        <h3>不确定该练哪套？先填身体档案</h3>
+        <p>暖期根据你的 BMI 与经期阶段，自动把运动库筛成最适合你的那一组，省心不纠结。</p>
+      </div>
+      <button class="btn btn-gold btn-lg" onclick="WCopenModal('bmiModal')">填写身体档案</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== 底部 ===== -->
+<footer class="ft">
+  <div class="container">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a class="brand" href="index.html" aria-label="暖期 WarmCycle 首页">
+          <span class="logo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FDF6F3"/><path d="M40 14c-9.5 0-17 7.4-17 16.6 0 4.9 2 9.2 5.2 12.3C25 38.5 23.5 33 23.5 27 23.5 18 31.5 12 40 14z" fill="#C09A4B"/><path d="M10 44c4-4 8-4 12 0s8 4 12 0 8-4 12 0 6 3.6 8 3" fill="none" stroke="#D8708F" stroke-width="4" stroke-linecap="round"/></svg></span>
+          <span>暖期·WarmCycle<small>WARMCYCLE</small></span>
+        </a>
+        <p>按你的体型 × 经期阶段，给对运动、吃对饭。女性经期专属运动与饮食科普平台。</p>
+      </div>
+      <div>
+        <h4>运动体系</h4>
+        <ul>
+          <li><a href="workouts.html">居家运动库</a></li>
+          <li><a href="plans.html">周期训练专题</a></li>
+          <li><a href="downloads.html">免费打卡资料</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>饮食体系</h4>
+        <ul>
+          <li><a href="nutrition.html">营养饮食知识库</a></li>
+          <li><a href="plans.html">经期三阶段计划</a></li>
+          <li><a href="cases.html">普通人改造案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="faq.html">饮食运动常见问答</a></li>
+          <li><a href="index.html#contact">联系我们</a></li>
+          <li><a href="index.html#tiers">BMI 体型分层</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-note" style="margin-top:30px">⚠️ 免责声明：暖期 WarmCycle 提供的内容均为健康科普与生活建议，不构成医疗诊断或治疗方案。经期不适严重、经量异常、或其他健康问题，请务必及时咨询专业医生。个体差异较大，请结合自身体感量力而行。</div>
+    <div class="ft-bottom">
+      <span>© <span id="yr">2026</span> 暖期 WarmCycle · 女性经期专属运动饮食科普网站</span>
+      <span>健康科普 · 不做医疗建议 · 陪伴你的每一个周期</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== BMI 档案弹窗（共享块） ===== -->
+<div class="modal" id="bmiModal" role="dialog" aria-modal="true" aria-label="我的身体档案">
+  <div class="modal-bg"></div>
+  <div class="modal-box">
+    <div class="modal-hd">
+      <h3>我的身体档案</h3>
+      <button class="close modal-close" aria-label="关闭"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-sub">填写一次，暖期自动算好你的 BMI，并为你匹配偏瘦 / 正常 / 超重专属内容。</p>
+      <form id="bmiForm">
+        <div class="form-row">
+          <div class="field"><label for="bmi-age">年龄</label><input id="bmi-age" name="age" type="number" min="12" max="80" placeholder="如 25" required></div>
+          <div class="field"><label for="bmi-height">身高（cm）</label><input id="bmi-height" name="height" type="number" min="120" max="220" placeholder="如 160" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="bmi-weight">体重（kg）</label><input id="bmi-weight" name="weight" type="number" min="30" max="200" placeholder="如 52" required></div>
+          <div class="field"><label for="bmi-routine">日常作息</label>
+            <select id="bmi-routine" name="routine">
+              <option>久坐办公/上课</option>
+              <option>经常运动</option>
+              <option>常熬夜</option>
+              <option>作息规律</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="bmi-need">主要需求</label>
+          <select id="bmi-need" name="need">
+            <option>减脂</option>
+            <option>塑形</option>
+            <option>调理气血</option>
+            <option>去水肿</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%">计算我的 BMI</button>
+        <div class="bmi-result" id="bmiResult"></div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

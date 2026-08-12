@@ -1,0 +1,587 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>暖期 WarmCycle · 女性经期专属运动与饮食科普网站｜经期前中后全周期指南</title>
+<meta name="description" content="暖期 WarmCycle 专注女性经期健康：按你的体型(BMI)与经期阶段，智能匹配专属运动与饮食方案。经期前调理、经期中舒缓、经期后黄金塑形，居家无器械也能落地。本内容为健康科普，不构成医疗建议。">
+<link rel="canonical" href="https://www.warmcycle.cn/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="暖期 WarmCycle">
+<meta property="og:title" content="暖期 WarmCycle · 女性经期专属运动与饮食科普网站">
+<meta property="og:description" content="按你的体型 × 经期阶段，给对运动、吃对饭。经期前中后全周期运动指导与饮食调理方案，BMI 智能分层，居家无器械可落地。">
+<meta property="og:url" content="https://www.warmcycle.cn/">
+<meta property="og:image" content="https://www.warmcycle.cn/assets/images/H01-hero.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/css/design-tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"暖期 WarmCycle",
+      "url":"https://www.warmcycle.cn/",
+      "logo":"https://www.warmcycle.cn/assets/favicon.svg",
+      "description":"女性经期专属运动与饮食科普平台，按体型与经期阶段智能分发内容。"
+    },
+    {
+      "@type":"WebSite",
+      "name":"暖期 WarmCycle",
+      "url":"https://www.warmcycle.cn/",
+      "inLanguage":"zh-CN"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<!-- ===== 顶部导航（共享块） ===== -->
+<header class="hd">
+  <div class="container hd-in">
+    <a class="brand" href="index.html" aria-label="暖期 WarmCycle 首页">
+      <span class="logo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FDF6F3"/><path d="M40 14c-9.5 0-17 7.4-17 16.6 0 4.9 2 9.2 5.2 12.3C25 38.5 23.5 33 23.5 27 23.5 18 31.5 12 40 14z" fill="#C09A4B"/><path d="M10 44c4-4 8-4 12 0s8 4 12 0 8-4 12 0 6 3.6 8 3" fill="none" stroke="#D8708F" stroke-width="4" stroke-linecap="round"/></svg></span>
+      <span>暖期·WarmCycle<small>WARMCYCLE</small></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html" class="active">首页</a>
+      <a href="workouts.html">居家运动库</a>
+      <a href="nutrition.html">营养饮食知识库</a>
+      <a href="plans.html">周期训练专题</a>
+      <a href="cases.html">改造案例</a>
+      <a href="downloads.html">打卡资料</a>
+      <a href="faq.html">常见问答</a>
+    </nav>
+    <button class="btn btn-primary btn-sm hd-cta" onclick="WCopenModal('bmiModal')">我的身体档案</button>
+    <button class="hamburger" id="drawerOpen" aria-label="打开菜单">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- 移动端抽屉 -->
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="菜单">
+  <button class="drawer-close" id="drawerClose" aria-label="关闭菜单"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <a class="dr-link active" href="index.html">首页</a>
+  <a class="dr-link" href="workouts.html">居家运动库</a>
+  <a class="dr-link" href="nutrition.html">营养饮食知识库</a>
+  <a class="dr-link" href="plans.html">周期训练专题</a>
+  <a class="dr-link" href="cases.html">改造案例</a>
+  <a class="dr-link" href="downloads.html">打卡资料</a>
+  <a class="dr-link" href="faq.html">常见问答</a>
+  <button class="btn btn-primary dr-cta" onclick="WCcloseDrawer();WCopenModal('bmiModal')">我的身体档案</button>
+  <p class="dr-sub">暖期 WarmCycle · 健康科普，不做医疗建议</p>
+</div>
+
+<!-- ===== 主体内容 ===== -->
+<main id="main">
+
+<!-- ===== Hero ===== -->
+<section class="hero" aria-label="首屏">
+  <div class="hero-bg"></div>
+  <div class="hero-orb o1"></div>
+  <div class="hero-orb o2"></div>
+  <div class="container hero-inner">
+    <div>
+      <span class="tag"><span class="dot"></span>女性经期专属 · 运动饮食科普站</span>
+      <h1>让经期，<em>不再是难题</em><br>而是更懂身体的开始</h1>
+      <p class="lead">暖期按你的「体型 × 经期阶段」智能匹配：经期前调理、经期中舒缓、经期后黄金塑形。所有运动在家无器械就能做，所有饮食普通食材就能搞定。</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary btn-lg" onclick="WCopenModal('bmiModal')">填写身体档案 · 免费匹配</button>
+        <a class="btn btn-ghost btn-lg" href="plans.html">看经期三阶段计划</a>
+      </div>
+      <div class="assurance">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>BMI 智能分层</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>经期前中后全覆盖</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>居家零器械</div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="ph wide has-img" data-slot="H01" data-label="hero 柔光瑜伽场景"><img src="assets/images/H01-hero.jpg" alt="hero 柔光瑜伽场景" loading="eager" fetchpriority="high"></div>
+      <div class="hero-float f1">💗 经期中舒缓 · 3 组拉伸</div>
+      <div class="hero-float f2">🥗 经期后黄金期 · 减脂 14 天</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 个性化横幅（BMI 档案激活后出现） ===== -->
+<div class="container" id="pPersonal" style="display:none;margin-top:34px"></div>
+
+<!-- ===== 人群分层 ===== -->
+<section id="tiers" aria-labelledby="tiers-h">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">千人千面 · BMI 分层</span>
+      <h2 id="tiers-h">先认识你的体型，再看专属方案</h2>
+      <p>填写一次身体档案，暖期自动算好 BMI，把你领进最适合自己的内容专区——不盲目跟练，不盲目节食。</p>
+    </div>
+    <div class="tier-grid">
+      <article class="tier-card slim">
+        <div class="tc-top"><h3>偏瘦体型</h3><span class="tc-badge">BMI &lt; 18.5</span></div>
+        <p>经期易乏力、气血不足、畏寒。重点：养气血、温和增肌、体态紧致，吃出红润气色。</p>
+        <div class="tc-tags"><span>补气血</span><span>温和增肌</span><span>体态紧致</span></div>
+        <div class="ph sm has-img" data-slot="H02" data-label="偏瘦体型代表图"><img src="assets/images/H02-ti-slim.jpg" alt="偏瘦体型代表图" loading="lazy"></div>
+      </article>
+      <article class="tier-card normal">
+        <div class="tc-top"><h3>正常体型</h3><span class="tc-badge">BMI 18.5–23.9</span></div>
+        <p>经期维稳、易水肿、小腹容易鼓。重点：经期维稳、体态塑形、消肿减脂，维持健康好状态。</p>
+        <div class="tc-tags"><span>经期维稳</span><span>体态塑形</span><span>消肿减脂</span></div>
+        <div class="ph sm has-img" data-slot="H03" data-label="正常体型代表图"><img src="assets/images/H03-ti-normal.jpg" alt="正常体型代表图" loading="lazy"></div>
+      </article>
+      <article class="tier-card plus">
+        <div class="tc-top"><h3>超重/大体重</h3><span class="tc-badge">BMI ≥ 24</span></div>
+        <p>经期更怕累、膝盖压力大。重点：低冲击减脂、去水肿、温和控卡，运动不伤身、减脂不节食。</p>
+        <div class="tc-tags"><span>低冲击减脂</span><span>去水肿</span><span>温和控卡</span></div>
+        <div class="ph sm has-img" data-slot="H04" data-label="超重体型代表图"><img src="assets/images/H04-ti-plus.jpg" alt="超重体型代表图" loading="lazy"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 经期全周期 ===== -->
+<section id="cycle" style="background:var(--surface-2)" aria-labelledby="cycle-h">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">全周期陪伴</span>
+      <h2 id="cycle-h">月经周期不只是来潮那几天，而是一个月的功课</h2>
+      <p>同一套运动、同一种吃法，在不同阶段效果天差地别。暖期把月经周期拆成三个阶段，每段都给到「运动重点 + 饮食重点」。</p>
+    </div>
+    <div class="cycle-track">
+      <article class="cycle-step">
+        <div class="cs-phase"><span class="cs-days">经期前 · 第 14–28 天</span></div>
+        <h3>调理期</h3>
+        <div class="cs-grid">
+          <div class="cs-item"><b>运动重点</b><span>低强度舒缓为主，避免腹部高强度冲击，缓解经前腰酸、烦躁</span></div>
+          <div class="cs-item"><b>饮食重点</b><span>暖宫补气血，优质蛋白 + 温热食材，缓解经前水肿与情绪波动</span></div>
+        </div>
+        <a class="cc-go" href="plans.html">查看经期前计划<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="ph sm has-img" style="margin-top:16px" data-slot="H05" data-label="经期前调理图"><img src="assets/images/H05-cycle-pre.jpg" alt="经期前调理图" loading="lazy"></div>
+      </article>
+      <article class="cycle-step">
+        <div class="cs-phase"><span class="cs-days">经期中 · 第 1–5 天</span></div>
+        <h3>舒缓期</h3>
+        <div class="cs-grid">
+          <div class="cs-item"><b>运动重点</b><span>拉伸放松为主，缓解腰酸腹痛，绝不剧烈，量力而行</span></div>
+          <div class="cs-item"><b>饮食重点</b><span>补铁补钙，温热清淡不刺激，红糖姜茶类饮品放松身心</span></div>
+        </div>
+        <a class="cc-go" href="plans.html">查看经期中计划<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="ph sm has-img" style="margin-top:16px" data-slot="H06" data-label="经期中舒缓图"><img src="assets/images/H06-cycle-mid.jpg" alt="经期中舒缓图" loading="lazy"></div>
+      </article>
+      <article class="cycle-step">
+        <div class="cs-phase"><span class="cs-days">经期后 · 第 6–13 天</span></div>
+        <h3>黄金期</h3>
+        <div class="cs-grid">
+          <div class="cs-item"><b>运动重点</b><span>体能回升、状态更好：塑形、有氧、力量循序加量，减脂更顺</span></div>
+          <div class="cs-item"><b>饮食重点</b><span>高蛋白 + 均衡碳控，状态回升期稳住饮食，稳步减脂不反弹</span></div>
+        </div>
+        <a class="cc-go" href="plans.html">查看经期后计划<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="ph sm has-img" style="margin-top:16px" data-slot="H07" data-label="经期后黄金期图"><img src="assets/images/H07-cycle-post.jpg" alt="经期后黄金期图" loading="lazy"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 运动体系 preview ===== -->
+<section id="workouts" aria-labelledby="workouts-h">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">运动体系 · 按阶段适配</span>
+      <h2 id="workouts-h">在家就能做的经期友好运动</h2>
+      <p>所有动作都标注了「经期前 / 经期中 / 经期后」适配与体型适配，找到适合当下的那套，不勉强、不伤身。</p>
+    </div>
+    <div class="cat-grid">
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H08" data-label="大体重低冲击运动"><img src="assets/images/H08-cat-heavy.jpg" alt="大体重低冲击运动" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">超重友好</span><span class="bd">不伤膝</span><span class="bd">去水肿</span></div>
+          <h3>大体重低冲击运动</h3>
+          <p>脚不离地的深蹲、跪姿俯卧撑、靠墙静蹲——保护膝盖，经期也能安心练。</p>
+          <a class="cc-go" href="workouts.html">进运动库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H09" data-label="无器械居家运动"><img src="assets/images/H09-cat-noequip.jpg" alt="无器械居家运动" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">学生党</span><span class="bd">零器械</span><span class="bd">零门槛</span></div>
+          <h3>无器械居家运动</h3>
+          <p>不需要哑铃瑜伽垫，一把椅子一张床垫就够——宿舍、租房、办公室随时开练。</p>
+          <a class="cc-go" href="workouts.html">进运动库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H10" data-label="体态塑形训练"><img src="assets/images/H10-cat-posture.jpg" alt="体态塑形训练" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">久坐族</span><span class="bd">圆肩驼背</span><span class="bd">假胯宽</span></div>
+          <h3>体态塑形训练</h3>
+          <p>改善圆肩、驼背、假胯宽、小肚子——久坐上班族最容易出现的四个体态问题。</p>
+          <a class="cc-go" href="workouts.html">进运动库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H11" data-label="经期有氧舒缓拉伸"><img src="assets/images/H11-cat-aerobic.jpg" alt="经期有氧舒缓拉伸" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">经期专用</span><span class="bd">缓解腰酸</span><span class="bd">放松</span></div>
+          <h3>有氧舒缓拉伸</h3>
+          <p>猫牛式、蝴蝶式、腰部侧拉伸——经期专用放松动作，缓解腰酸腹痛与紧张情绪。</p>
+          <a class="cc-go" href="workouts.html">进运动库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H12" data-label="新手零基础入门"><img src="assets/images/H12-cat-beginner.jpg" alt="新手零基础入门" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">零基础</span><span class="bd">小白友好</span><span class="bd">低强度</span></div>
+          <h3>新手零基础入门</h3>
+          <p>没运动基础也敢练：从 5 分钟超低强度开始，循序渐进养成习惯，先动起来再追求强度。</p>
+          <a class="cc-go" href="workouts.html">进运动库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="cat-card" style="background:linear-gradient(160deg,var(--pri-soft),var(--surface));justify-content:center;align-items:center;text-align:center">
+        <div class="cc-body" style="align-items:center;justify-content:center">
+          <div style="font-size:40px;line-height:1">🏠</div>
+          <h3>全部 25+ 个动作</h3>
+          <p>每个动作都标注阶段适配与体型适配，智能筛选出最适合你的那一套。</p>
+          <a class="btn btn-primary" href="workouts.html">去居家运动库</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 饮食体系 preview ===== -->
+<section id="nutrition" style="background:var(--surface-2)" aria-labelledby="nutrition-h">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">饮食体系 · 普通食材搞定</span>
+      <h2 id="nutrition-h">吃对，比吃少更重要</h2>
+      <p>不节食、不挨饿，按经期阶段与体型吃：补气血、减脂低卡、增肌养气血……食堂、外卖、宿舍都能用。</p>
+    </div>
+    <div class="cat-grid">
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H13" data-label="经期调理食谱"><img src="assets/images/H13-cat-tonic.jpg" alt="经期调理食谱" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">补气血</span><span class="bd">暖宫</span><span class="bd">止痛</span></div>
+          <h3>经期专属调理饮食</h3>
+          <p>红糖姜茶、红枣枸杞汤、桂圆红豆粥——温热食材暖宫止痛，经期吃得舒服。</p>
+          <a class="cc-go" href="nutrition.html">进饮食库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H14" data-label="减脂低卡食谱"><img src="assets/images/H14-cat-slim.jpg" alt="减脂低卡食谱" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">超重友好</span><span class="bd">温和</span><span class="bd">不节食</span></div>
+          <h3>减脂低卡饮食</h3>
+          <p>替换高油高糖，用蔬菜垫饱腹感——不节食也能温和掉秤，经期照样吃好。</p>
+          <a class="cc-go" href="nutrition.html">进饮食库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H15" data-label="增肌养气血食谱"><img src="assets/images/H15-cat-muscle.jpg" alt="增肌养气血食谱" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">偏瘦友好</span><span class="bd">增重</span><span class="bd">不发胖</span></div>
+          <h3>增肌养气血饮食</h3>
+          <p>偏瘦女孩也能长点肉：优质蛋白 + 健康碳水，增肌养气血，越吃越有精神。</p>
+          <a class="cc-go" href="nutrition.html">进饮食库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H16" data-label="控糖抗炎饮食"><img src="assets/images/H16-cat-sugar.jpg" alt="控糖抗炎饮食" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">控糖</span><span class="bd">抗炎</span><span class="bd">抗痘</span></div>
+          <h3>控糖抗炎饮食</h3>
+          <p>少糖少精制碳水，改善经期痘痘、水肿与内分泌紊乱——吃出稳定好状态。</p>
+          <a class="cc-go" href="nutrition.html">进饮食库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H17" data-label="懒人外卖宿舍餐"><img src="assets/images/H17-cat-lazy.jpg" alt="懒人外卖宿舍餐" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">学生党</span><span class="bd">上班族</span><span class="bd">没空做饭</span></div>
+          <h3>懒人外卖/宿舍简易饮食</h3>
+          <p>没时间做饭？教你点外卖怎么选、宿舍用热水壶怎么煮——健康也可以偷懒。</p>
+          <a class="cc-go" href="nutrition.html">进饮食库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="cat-card">
+        <div class="ph wide has-img" data-slot="H18" data-label="特殊人群饮食"><img src="assets/images/H18-cat-special.jpg" alt="特殊人群饮食" loading="lazy"></div>
+        <div class="cc-body">
+          <div class="cc-tags"><span class="st">产后</span><span class="bd">久坐族</span><span class="bd">学生党</span></div>
+          <h3>特殊人群饮食</h3>
+          <p>产后恢复期、久坐上班族、学生党各有侧重——按你的处境给建议，不套模板。</p>
+          <a class="cc-go" href="nutrition.html">进饮食库<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 周期专题 showcase ===== -->
+<section id="plans" aria-labelledby="plans-h">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">周期训练专题</span>
+      <h2 id="plans-h">像订计划一样，安排你的每一天</h2>
+      <p>7 天 / 14 天 专题 + 整周期 28 天打卡，照着执行就行，不必自己动脑搭配。</p>
+    </div>
+    <div class="plan-grid">
+      <article class="plan-card">
+        <div class="pc-num">01</div>
+        <span class="pc-days">7 天</span>
+        <h3>经期前调理计划</h3>
+        <p>预防爆痘、水肿、情绪暴躁——提前 7 天把身体状态调好。</p>
+        <ul class="pc-list">
+          <li>每日 15 分钟舒缓拉伸</li>
+          <li>低盐控糖，提前排水肿</li>
+          <li>红枣枸杞，稳定情绪</li>
+        </ul>
+        <a class="pc-cta" href="plans.html">查看完整计划<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="plan-card">
+        <div class="pc-num">02</div>
+        <span class="pc-days">7 天</span>
+        <h3>经期中舒缓计划</h3>
+        <p>止痛、放松、不发胖——最难受的这几天，暖期陪你慢慢过。</p>
+        <ul class="pc-list">
+          <li>猫牛式 + 蝴蝶式放松腰背</li>
+          <li>补铁补钙，清淡温热餐</li>
+          <li>保证睡眠，不勉强运动</li>
+        </ul>
+        <a class="pc-cta" href="plans.html">查看完整计划<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="plan-card">
+        <div class="pc-num">03</div>
+        <span class="pc-days">14 天</span>
+        <h3>经期后黄金减脂期</h3>
+        <p>体能回升期计划——循序加量，减脂塑形更稳更顺。</p>
+        <ul class="pc-list">
+          <li>有氧 + 力量结合训练</li>
+          <li>高蛋白均衡控碳</li>
+          <li>每日打卡，28 天蜕变</li>
+        </ul>
+        <a class="pc-cta" href="plans.html">查看完整计划<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 改造案例 gallery ===== -->
+<section id="cases" style="background:var(--surface-2)" aria-labelledby="cases-h">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">普通人改造案例</span>
+      <h2 id="cases-h">她们没有天赋，只是用对了方法</h2>
+      <p>全部案例来自普通女孩：学生、上班族、产后妈妈、久坐族——同一个方法，不同的起点。</p>
+    </div>
+    <div class="case-grid">
+      <article class="case-card">
+        <div class="c-ba">
+          <div class="ph has-img" data-slot="H19" data-label="案例一 改造前"><img src="assets/images/H19-case1-before.jpg" alt="案例一 改造前" loading="lazy"></div>
+          <div class="ph has-img" data-slot="H20" data-label="案例一 改造后"><img src="assets/images/H20-case1-after.jpg" alt="案例一 改造后" loading="lazy"></div>
+        </div>
+        <div class="cc-body">
+          <div class="c-tags"><span>上班族</span><span>超重→正常</span><span>久坐</span></div>
+          <h3>小满 · 30 岁 · 办公室文员</h3>
+          <p class="c-q">"以前每次经期都请假，现在按周期练，反而成了最精神的时候。"</p>
+          <div class="c-stat"><span>BMI <b>24 → 21.5</b></span><span>坚持 <b>3 个周期</b></span></div>
+        </div>
+      </article>
+      <article class="case-card">
+        <div class="c-ba">
+          <div class="ph has-img" data-slot="H21" data-label="案例二 改造前"><img src="assets/images/H21-case2-before.jpg" alt="案例二 改造前" loading="lazy"></div>
+          <div class="ph has-img" data-slot="H22" data-label="案例二 改造后"><img src="assets/images/H22-case2-after.jpg" alt="案例二 改造后" loading="lazy"></div>
+        </div>
+        <div class="cc-body">
+          <div class="c-tags"><span>产后妈妈</span><span>偏瘦</span><span>养气血</span></div>
+          <h3>阿悦 · 28 岁 · 产后恢复</h3>
+          <p class="c-q">"产后没力气练高强度，暖期给的温和增肌让我慢慢找回状态。"</p>
+          <div class="c-stat"><span>气血 <b>明显改善</b></span><span>坚持 <b>2 个周期</b></span></div>
+        </div>
+      </article>
+      <article class="case-card">
+        <div class="c-ba">
+          <div class="ph has-img" data-slot="H23" data-label="案例三 改造前"><img src="assets/images/H23-case3-before.jpg" alt="案例三 改造前" loading="lazy"></div>
+          <div class="ph has-img" data-slot="H24" data-label="案例三 改造后"><img src="assets/images/H24-case3-after.jpg" alt="案例三 改造后" loading="lazy"></div>
+        </div>
+        <div class="cc-body">
+          <div class="c-tags"><span>学生党</span><span>超重</span><span>减脂</span></div>
+          <h3>小鹿 · 21 岁 · 大三学生</h3>
+          <p class="c-q">"宿舍没器械，靠暖期的低冲击训练和食堂搭配，一个假期掉了 12 斤。"</p>
+          <div class="c-stat"><span>BMI <b>27 → 24.6</b></span><span>坚持 <b>21 天</b></span></div>
+        </div>
+      </article>
+    </div>
+    <p class="case-note">以上为按暖期方法整理的示例展示，为保护隐私使用化名与示意数据。更多真实改造案例正在征集中。</p>
+  </div>
+</section>
+
+<!-- ===== 免费资料下载 CTA ===== -->
+<section id="downloads" aria-labelledby="downloads-h">
+  <div class="container">
+    <div class="dl-band">
+      <div>
+        <h3 id="downloads-h">经期打卡资料 · 即将免费上线</h3>
+        <p>经期打卡表、14 天 / 28 天计划表、食谱清单模板正在最后打包中，上线后即可免费下载。先逛已上线的<a href="workouts.html" style="color:var(--gold-soft);font-weight:600">运动库</a>与<a href="nutrition.html" style="color:var(--gold-soft);font-weight:600">饮食库</a>吧。</p>
+      </div>
+      <a class="btn btn-gold btn-lg" href="downloads.html">查看下载预告</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ preview ===== -->
+<section id="faq" style="background:var(--surface-2)" aria-labelledby="faq-h">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">常见问答</span>
+      <h2 id="faq-h">你关心的问题，这里先答一部分</h2>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="fq-q" type="button">经期到底能不能运动？<span class="fq-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="fq-a">可以，但要"看阶段"。经期前中后运动强度应不同：经期中以舒缓拉伸为主，绝不剧烈；经期后体能回升可正常训练。如果经痛严重或医生建议休息，就听身体的，不勉强。</div>
+      </div>
+      <div class="faq-item">
+        <button class="fq-q" type="button">BMI 偏低还"减肥"吗？<span class="fq-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="fq-a">偏瘦体型的重点不是减脂，而是养气血、温和增肌、体态紧致。你更需要的是营养密度高的饮食和低强度力量训练，让身体更紧致有型，而不是数字越小越好。</div>
+      </div>
+      <div class="faq-item">
+        <button class="fq-q" type="button">大体重运动会不会伤膝盖？<span class="fq-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="fq-a">会，如果做高冲击动作（跳绳、跑跳）的话。所以暖期给大体重人群优先安排低冲击动作：靠墙静蹲、跪姿俯卧撑、坐姿腿部训练等，脚不离地、不弹跳，保护膝盖同时有效燃脂。</div>
+      </div>
+      <div style="text-align:center;margin-top:26px"><a class="btn btn-ghost" href="faq.html">查看全部问答</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 联系 / 订阅 ===== -->
+<section id="contact" aria-labelledby="contact-h">
+  <div class="container">
+    <div class="sec-head">
+      <span class="kicker">联系我们</span>
+      <h2 id="contact-h">想说的、想问的，留言给我们</h2>
+      <p>暖期不做 APP、不卖商品，只做认真、温暖的健康科普。有任何建议或想看的专题，欢迎告诉我们。</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h3>我们很乐意听你说</h3>
+        <p>每条留言都会被认真阅读。你的反馈会直接决定下一个专题做什么——也许下个专题就是为你而写。</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z"/><path d="M3 7l9 6 9-6"/></svg>邮箱：hello@warmcycle.cn</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.9-7-11a7 7 0 0 1 14 0c0 6.1-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>专为学生、上班族、产后女性服务</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>工作日 10:00–18:00 回复</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="field"><label for="cf-name">怎么称呼你</label><input id="cf-name" type="text" placeholder="你的昵称" required></div>
+          <div class="field"><label for="cf-email">邮箱</label><input id="cf-email" type="email" placeholder="you@example.com" required></div>
+        </div>
+        <div class="field">
+          <label for="cf-topic">我想了解</label>
+          <select id="cf-topic">
+            <option>经期运动</option>
+            <option>经期饮食</option>
+            <option>周期计划</option>
+            <option>其他建议</option>
+          </select>
+        </div>
+        <div class="field"><label for="cf-msg">留言内容</label><textarea id="cf-msg" placeholder="想说什么都可以……" required></textarea></div>
+        <button type="submit" class="btn btn-primary btn-lg">发送留言</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== 底部 ===== -->
+<footer class="ft">
+  <div class="container">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a class="brand" href="index.html" aria-label="暖期 WarmCycle 首页">
+          <span class="logo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FDF6F3"/><path d="M40 14c-9.5 0-17 7.4-17 16.6 0 4.9 2 9.2 5.2 12.3C25 38.5 23.5 33 23.5 27 23.5 18 31.5 12 40 14z" fill="#C09A4B"/><path d="M10 44c4-4 8-4 12 0s8 4 12 0 8-4 12 0 6 3.6 8 3" fill="none" stroke="#D8708F" stroke-width="4" stroke-linecap="round"/></svg></span>
+          <span>暖期·WarmCycle<small>WARMCYCLE</small></span>
+        </a>
+        <p>按你的体型 × 经期阶段，给对运动、吃对饭。女性经期专属运动与饮食科普平台。</p>
+      </div>
+      <div>
+        <h4>运动体系</h4>
+        <ul>
+          <li><a href="workouts.html">居家运动库</a></li>
+          <li><a href="plans.html">周期训练专题</a></li>
+          <li><a href="downloads.html">免费打卡资料</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>饮食体系</h4>
+        <ul>
+          <li><a href="nutrition.html">营养饮食知识库</a></li>
+          <li><a href="plans.html">经期三阶段计划</a></li>
+          <li><a href="cases.html">普通人改造案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="faq.html">饮食运动常见问答</a></li>
+          <li><a href="index.html#contact">联系我们</a></li>
+          <li><a href="index.html#tiers">BMI 体型分层</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-note" style="margin-top:30px">⚠️ 免责声明：暖期 WarmCycle 提供的内容均为健康科普与生活建议，不构成医疗诊断或治疗方案。经期不适严重、经量异常、或其他健康问题，请务必及时咨询专业医生。个体差异较大，请结合自身体感量力而行。</div>
+    <div class="ft-bottom">
+      <span>© <span id="yr">2026</span> 暖期 WarmCycle · 女性经期专属运动饮食科普网站</span>
+      <span>健康科普 · 不做医疗建议 · 陪伴你的每一个周期</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== BMI 档案弹窗（共享块） ===== -->
+<div class="modal" id="bmiModal" role="dialog" aria-modal="true" aria-label="我的身体档案">
+  <div class="modal-bg"></div>
+  <div class="modal-box">
+    <div class="modal-hd">
+      <h3>我的身体档案</h3>
+      <button class="close modal-close" aria-label="关闭"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-sub">填写一次，暖期自动算好你的 BMI，并为你匹配偏瘦 / 正常 / 超重专属内容。</p>
+      <form id="bmiForm">
+        <div class="form-row">
+          <div class="field"><label for="bmi-age">年龄</label><input id="bmi-age" name="age" type="number" min="12" max="80" placeholder="如 25" required></div>
+          <div class="field"><label for="bmi-height">身高（cm）</label><input id="bmi-height" name="height" type="number" min="120" max="220" placeholder="如 160" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="bmi-weight">体重（kg）</label><input id="bmi-weight" name="weight" type="number" min="30" max="200" placeholder="如 52" required></div>
+          <div class="field"><label for="bmi-routine">日常作息</label>
+            <select id="bmi-routine" name="routine">
+              <option>久坐办公/上课</option>
+              <option>经常运动</option>
+              <option>常熬夜</option>
+              <option>作息规律</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="bmi-need">主要需求</label>
+          <select id="bmi-need" name="need">
+            <option>减脂</option>
+            <option>塑形</option>
+            <option>调理气血</option>
+            <option>去水肿</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%">计算我的 BMI</button>
+        <div class="bmi-result" id="bmiResult"></div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
